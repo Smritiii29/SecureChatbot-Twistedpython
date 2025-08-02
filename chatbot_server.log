@@ -1,0 +1,7 @@
+2025-04-18 06:43:20+0530 [-] Log opened.
+2025-04-18 06:43:20+0530 [-] ChatBotFactory starting on 9000
+2025-04-18 06:43:20+0530 [-] Starting factory <__main__.ChatBotFactory object at 0x106aa2660>
+2025-04-18 06:44:12+0530 [-] Received SIGINT, shutting down.
+2025-04-18 06:44:12+0530 [__main__.ChatBotFactory] (TCP Port 9000 Closed)
+2025-04-18 06:44:12+0530 [-] Stopping factory <__main__.ChatBotFactory object at 0x106aa2660>
+2025-04-18 06:44:12+0530 [-] Main loop terminated.

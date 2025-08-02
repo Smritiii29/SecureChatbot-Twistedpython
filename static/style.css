@@ -1,0 +1,94 @@
+/* General body and background styling */
+body {
+    background-color: skyblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Chat container styling */
+.chat-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Styling for "Chat with our Bot!" text */
+h1 {
+    font-size: 32px;  /* Increase font size */
+    font-weight: bold;  /* Make it bold */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Chatbox for conversation */
+.chatbox {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+/* Styling for the text */
+.chatbox p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* Input form styling */
+form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+form input {
+    width: 80%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+/* Styling for cloud animation */
+@keyframes moveClouds {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(100vw); }
+}
+
+.clouds {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 200%;
+    height: 50px;
+    background: url('https://www.transparenttextures.com/patterns/cloudy.png') repeat-x;
+    animation: moveClouds 60s linear infinite;
+}
+
+.clouds img {
+    height: 50px;
+    width: auto;
+}
